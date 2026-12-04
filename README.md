@@ -213,3 +213,33 @@ Documentation and experimental images will be added to this repository.
 This project demonstrates the successful deployment and numerical validation of an INT8-oriented CNN on physical FPGA hardware.
 
 Further work focuses on performance optimization and model generalization. Real-time inference and universal image-quality improvement have not yet been demonstrated.
+
+---
+
+## 17. Experimental Results and Visual Demonstration
+
+### Clean Image Restoration
+
+128 × 128 grayscale input reconstructed into a 256 × 256 output using the FPGA CNN accelerator.
+
+![Clean Image Restoration](assets/LinkedIn_01_Clean_Restoration.png)
+
+### Vivado Hardware Architecture
+
+Zynq Processing System, CNN accelerator, AXI interfaces, DDR memory, clock and reset integration.
+
+![Vivado Architecture](assets/LinkedIn_02_Vivado_Architecture.png)
+
+### Mild-Noise Image Restoration
+
+Experimental evaluation using Gaussian noise with a standard deviation of 0.02.
+
+![Mild Noise Restoration](assets/LinkedIn_03_Mild_Noise.png)
+
+### FPGA Hardware Validation
+
+Physical hardware execution, numerical verification, timing closure and resource utilization.
+
+![Hardware Validation](assets/LinkedIn_04_Hardware_Validation.png)
+
+---
