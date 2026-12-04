@@ -261,6 +261,134 @@ The comprehensive project report contains 44 pages and 27 modules covering the c
 
 ---
 
+---
+
+## 19. Repository Structure
+
+```text
+FPGA-INT8-CNN-Image-Restoration/
+├── assets/         # Architecture and experimental images
+├── docs/           # Complete technical documentation
+├── fpga/           # FPGA bitstream and hardware metadata
+├── hls/            # HLS source code and golden testbench
+├── model/          # Trained FP32 and QAT checkpoints
+├── notebooks/      # Training and testing workflows
+├── quantization/   # INT8 parameters and golden vectors
+├── results/        # Actual FPGA experimental data
+└── README.md
+```
+
+## 20. Getting Started
+
+### Software Requirements
+
+- Python 3
+- PyTorch
+- NumPy
+- Matplotlib
+- Pillow
+- OpenCV
+- Scikit-image
+- Jupyter Notebook
+- AMD Vitis HLS 2025.2
+- AMD Vivado 2025.2
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/madhu-venkat2007/FPGA-INT8-CNN-Image-Restoration.git
+
+cd FPGA-INT8-CNN-Image-Restoration
+```
+
+Repository access is required while it remains private.
+
+### Install Software Dependencies
+
+```bash
+pip install torch numpy matplotlib pillow opencv-python scikit-image notebook
+```
+
+### Software Image Testing
+
+Open:
+
+[Software Testing Notebook](notebooks/V4_Reusable_Colab_Image_Test.ipynb)
+
+This notebook supports FP32 and INT8 software inference,
+custom image testing, PSNR and SSIM evaluation.
+
+### HLS C++ Verification
+
+With a compatible C++ compiler installed:
+
+```bash
+cd hls
+g++ -O2 -std=c++11 v4_cnn.cpp v4_testbench_golden.cpp -o golden_test
+./golden_test
+```
+
+The golden testbench evaluates two 16 x 16 input cases
+against stored CPU integer reference outputs.
+
+### FPGA Hardware Testing
+
+Hardware requirements:
+
+- PYNQ-Z2 development board
+- Compatible PYNQ Linux image
+- Jupyter Notebook environment
+- FPGA bitstream and HWH metadata
+
+Open:
+
+[FPGA Testing Notebook](notebooks/CNN_V4_Testing.ipynb)
+
+Required hardware files:
+
+- fpga/cnn_v4.bit
+- fpga/cnn_v4.hwh
+
+The notebook implements overlay loading, DDR buffer
+allocation, AXI register communication, CNN execution
+and image reconstruction.
+
+This notebook is a reconstructed implementation based
+on the original hardware workflow. Physical board
+retesting of this notebook remains pending.
+
+### Model Development
+
+[Model Development and Training Notebook](notebooks/CNN_Model_Development_and_Training.ipynb)
+
+Contains the historical model development, training,
+quantization and hardware parameter export workflow.
+
+Dataset preparation and historical path configuration
+are required before repeating training.
+
+### Experimental Data
+
+- [Clean Image Results](results/FPGA_Clean_Test.npz)
+- [Mild Noise Results](results/FPGA_Mild_Noise_Test.npz)
+
+These files contain saved results from actual FPGA
+experiments.
+
+## 21. Reproducibility and Limitations
+
+- Physical FPGA implementation was successfully tested.
+- Golden test cases achieved 100% pixel agreement.
+- Full-size CPU-FPGA pixel agreement reached 99.9992%.
+- RTL co-simulation remains incomplete.
+- Updated notebooks require further end-to-end testing.
+- Complete Vivado project regeneration is not yet automated.
+- Real-time inference has not been demonstrated.
+- Image quality improvement depends on the input image.
+
+---
+
+
 
 Physical hardware execution, numerical verification, timing closure and resource utilization.
 
