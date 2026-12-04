@@ -6,6 +6,8 @@
 ![Clock](https://img.shields.io/badge/Clock-100MHz-green)
 ![Quantization](https://img.shields.io/badge/Quantization-INT8-purple)
 ![Status](https://img.shields.io/badge/Status-Hardware_Validated-brightgreen)
+[![Golden Verification](https://github.com/madhu-venkat2007/FPGA-INT8-CNN-Image-Restoration/actions/workflows/golden-test.yml/badge.svg)](https://github.com/madhu-venkat2007/FPGA-INT8-CNN-Image-Restoration/actions/workflows/golden-test.yml)
+
 
 ## 1. Project Overview
 
