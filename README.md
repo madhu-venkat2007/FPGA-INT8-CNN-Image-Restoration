@@ -237,6 +237,10 @@ Experimental evaluation using Gaussian noise with a standard deviation of 0.02.
 ![Mild Noise Restoration](assets/LinkedIn_03_Mild_Noise.png)
 
 ### FPGA Hardware Validation
+Physical hardware execution, numerical verification, timing closure and resource utilization.
+
+![Hardware Validation](assets/LinkedIn_04_Hardware_Validation.png)
+
 
 ---
 
@@ -385,13 +389,5 @@ experiments.
 - Complete Vivado project regeneration is not yet automated.
 - Real-time inference has not been demonstrated.
 - Image quality improvement depends on the input image.
-
----
-
-
-
-Physical hardware execution, numerical verification, timing closure and resource utilization.
-
-![Hardware Validation](assets/LinkedIn_04_Hardware_Validation.png)
 
 ---
