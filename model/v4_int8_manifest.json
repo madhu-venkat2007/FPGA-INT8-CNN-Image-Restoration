@@ -1,0 +1,136 @@
+{
+  "model": "V4_Clean_SR_INT8_QAT",
+  "source_epoch": 4,
+  "convolution_layers": 9,
+  "input_shape": [
+    1,
+    1,
+    128,
+    128
+  ],
+  "output_shape": [
+    1,
+    1,
+    256,
+    256
+  ],
+  "weights": "INT8 symmetric per output channel",
+  "activations": "INT8 symmetric per tensor",
+  "weight_layout": "OIHW",
+  "bias": "FP32 \u2014 fixed-point conversion pending",
+  "bicubic_skip": "FP32",
+  "upsampling": "PixelShuffle x2",
+  "correction_scale": 0.001142584951594472,
+  "weights_sha256": "d53141768168ce8cf88f19b7a96add4d70515b708b3f91bf0a13ad2636f2072d",
+  "hardware_verified": false,
+  "layers": [
+    {
+      "index": 0,
+      "name": "stem",
+      "shape_oihw": [
+        32,
+        1,
+        3,
+        3
+      ],
+      "input_activation_scale": 0.007874015718698502,
+      "max_quantization_error": 0.0
+    },
+    {
+      "index": 1,
+      "name": "body.0",
+      "shape_oihw": [
+        32,
+        32,
+        3,
+        3
+      ],
+      "input_activation_scale": 0.00938927847892046,
+      "max_quantization_error": 0.0
+    },
+    {
+      "index": 2,
+      "name": "body.2",
+      "shape_oihw": [
+        32,
+        32,
+        3,
+        3
+      ],
+      "input_activation_scale": 0.008624928072094917,
+      "max_quantization_error": 0.0
+    },
+    {
+      "index": 3,
+      "name": "body.4",
+      "shape_oihw": [
+        32,
+        32,
+        3,
+        3
+      ],
+      "input_activation_scale": 0.006977220065891743,
+      "max_quantization_error": 0.0
+    },
+    {
+      "index": 4,
+      "name": "body.6",
+      "shape_oihw": [
+        32,
+        32,
+        3,
+        3
+      ],
+      "input_activation_scale": 0.007735845632851124,
+      "max_quantization_error": 0.0
+    },
+    {
+      "index": 5,
+      "name": "body.8",
+      "shape_oihw": [
+        32,
+        32,
+        3,
+        3
+      ],
+      "input_activation_scale": 0.0076382155530154705,
+      "max_quantization_error": 0.0
+    },
+    {
+      "index": 6,
+      "name": "body.10",
+      "shape_oihw": [
+        32,
+        32,
+        3,
+        3
+      ],
+      "input_activation_scale": 0.011698118411004543,
+      "max_quantization_error": 0.0
+    },
+    {
+      "index": 7,
+      "name": "body.12",
+      "shape_oihw": [
+        32,
+        32,
+        3,
+        3
+      ],
+      "input_activation_scale": 0.015371983870863914,
+      "max_quantization_error": 0.0
+    },
+    {
+      "index": 8,
+      "name": "tail",
+      "shape_oihw": [
+        4,
+        32,
+        3,
+        3
+      ],
+      "input_activation_scale": 0.007238238118588924,
+      "max_quantization_error": 0.0
+    }
+  ]
+}
