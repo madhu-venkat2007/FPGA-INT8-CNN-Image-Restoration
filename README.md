@@ -238,6 +238,30 @@ Experimental evaluation using Gaussian noise with a standard deviation of 0.02.
 
 ### FPGA Hardware Validation
 
+---
+
+## 18. Complete Technical Documentation
+
+The comprehensive project report contains 44 pages and 27 modules covering the complete engineering journey from CNN development to physical FPGA validation.
+
+### Documentation Highlights
+
+- Model evolution from V1 to V4
+- CNN architecture and mathematical foundations
+- Training and INT8 quantization
+- Vitis HLS implementation
+- Vivado block design and AXI integration
+- Register mapping and DDR communication
+- Physical FPGA testing
+- Experimental results and output images
+- CPU-FPGA numerical verification
+- Debugging and future optimization
+
+[Download Complete Project Documentation (PDF)](docs/CNN_V4_Master_Project_and_Learning_Documentation.pdf)
+
+---
+
+
 Physical hardware execution, numerical verification, timing closure and resource utilization.
 
 ![Hardware Validation](assets/LinkedIn_04_Hardware_Validation.png)
